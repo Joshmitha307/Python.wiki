@@ -46,5 +46,7 @@ Mail : jtgc3@mail.umkc.edu
 ********
 
 
-### Conclusion : Finding correlation, K means clustering and finding the silhouette score has been done successfully
+### Conclusion : 
+
+Finding correlation, K means clustering and finding the silhouette score has been done successfully
 
