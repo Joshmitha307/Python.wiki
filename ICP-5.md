@@ -21,16 +21,25 @@ Mail : jtgc3@mail.umkc.edu
 
 ### Code Explanation : 
 
+1.
+
 Pandas library is imported. In the Sex column is female and male columns are mapped and then the corelation between the Survived and Sex columns is obtained.
 
 Corelation means the dependency of one item on the other item in the data set. It ranges between 1 and -1. The higher the value the greater the corelation.
 
 ![](https://github.com/Joshmitha307/Python/blob/master/ICP%205/Documentation%20/task1%20code.png?raw=true)
 
+2.
+
+
 Kmeans is imported from the Sklearn library. iloc is used to not to show the columns which we dont require, and then the remaining columns are printed. The number of clusters taken are 3. Seed is the random state we take. The data is fit into and prediction is done.
 
 
 ![](https://github.com/Joshmitha307/Python/blob/master/ICP%205/Documentation%20/task2%20code.png?raw=true)
+
+
+3.
+
 
 Using data.drop we split the columns Name and Private. For the clusters in range 2 to 7 we find out the silhouette score.
 
